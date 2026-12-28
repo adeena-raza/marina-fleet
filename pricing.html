@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing | Marina Fleet</title>
+  <meta name="description" content="Transparent charter pricing with an instant estimator." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%232563eb'/%3E%3Ccircle cx='12' cy='7' r='2' fill='%23fff'/%3E%3Cpath d='M11 9h2v8.5c2.500-.3 4.300-1.800 4.800-4l-1.600.4 2.300-3 1.100 3.500-1.500-.4C17.200 17.700 14.900 19.500 12 19.500s-5.200-1.800-5.100-5.900l-1.500.4 1.100-3.500 2.300 3-1.600-.4c.5 2.200 2.300 3.700 4.800 4z' fill='%23fff'/%3E%3C/svg%3E" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body data-page="pricing">
+  <div id="site-header"></div>
+  <main id="main">
+    <header class="page-header"><div class="container">
+      <h1 class="serif">Pricing</h1><p style="font-style:italic">No hidden fees. Includes Fuel, Captain, and Soft Drinks.</p><div class="rule"></div></div></header>
+    <section class="section-sm"><div class="container">
+      <div class="table-wrap"><table>
+        <thead><tr><th>Service Category</th><th>Duration</th><th>Base Price</th><th>Max Capacity</th><th>Includes</th></tr></thead>
+        <tbody><tr><td class="name">Coastal Cruise</td><td>4 Hours</td><td>$1,800</td><td>12 Guests</td><td>Snacks, Soft Drinks, Towels</td></tr>
+<tr><td class="name">Full-Day Offshore Fishing</td><td>8 Hours</td><td>$3,200</td><td>6 Anglers</td><td>Bait, Gear, Licensing, Cleaning</td></tr>
+<tr><td class="name">Sunset Champagne Tour</td><td>2 Hours</td><td>$950</td><td>10 Guests</td><td>2 Bottles Champagne, Charcuterie</td></tr>
+<tr><td class="name">Island Overnight</td><td>24 Hours</td><td>$5,500+</td><td>6 Guests</td><td>Full Meals, Private Chef, Toys</td></tr>
+</tbody></table></div>
+
+      <div class="grid g-split mt-8" style="align-items:start;margin-top:3rem">
+        <div>
+          <span class="eyebrow">Price estimator</span><h2 class="section-title serif mb-4">Estimate your trip</h2>
+          <p class="muted mb-6">Pick a package and extras for an instant estimate. Final price is confirmed at booking.</p>
+          <div class="field"><label for="e-pkg">Package</label><select id="e-pkg" class="input"></select></div>
+          <div class="field"><label for="e-guests">Guests <span id="e-gv" class="muted"></span></label><input id="e-guests" type="range" min="1" max="12" value="4" style="width:100%;accent-color:var(--blue-600)"></div>
+          <div class="label">Extras</div><div id="e-addons" style="display:grid;gap:.6rem"></div>
+        </div>
+        <div class="summary" style="position:sticky;top:6rem" aria-live="polite">
+          <h3 class="bold mb-4">Your estimate</h3><div id="e-lines"></div>
+          <div class="r total"><span>Estimated total</span><span id="e-total">$0</span></div>
+          <a href="booking.html" class="btn btn-primary btn-block mt-6">Continue to booking</a>
+        </div>
+      </div>
+
+      <div class="mt-8" style="margin-top:3rem;color:var(--slate-600)"><p class="semibold" style="color:var(--slate-800)">Notes</p>
+        <ul style="list-style:disc;margin:.75rem 0 0 1.5rem;display:grid;gap:.5rem">
+          <li>Custom routes and premium catering available.</li><li>Prices shown are examples; final pricing is confirmed at booking.</li><li>Taxes (6%) are added to hourly vessel bookings at checkout.</li></ul></div>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

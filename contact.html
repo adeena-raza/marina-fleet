@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Marina Fleet</title>
+  <meta name="description" content="Contact Marina Fleet to plan your charter." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%232563eb'/%3E%3Ccircle cx='12' cy='7' r='2' fill='%23fff'/%3E%3Cpath d='M11 9h2v8.5c2.500-.3 4.300-1.800 4.800-4l-1.600.4 2.300-3 1.100 3.500-1.500-.4C17.200 17.700 14.900 19.500 12 19.500s-5.200-1.800-5.100-5.900l-1.500.4 1.100-3.500 2.300 3-1.600-.4c.5 2.200 2.300 3.700 4.800 4z' fill='%23fff'/%3E%3C/svg%3E" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body data-page="contact">
+  <div id="site-header"></div>
+  <main id="main">
+    <header class="page-header"><div class="container">
+      <h1 class="serif">Contact Marina Fleet</h1>
+      <p>We’re ready to plan your perfect sea experience.</p>
+      <div class="rule"></div>
+    </div></header>
+    <section class="section-sm"><div class="container"><div class="grid g-split" style="align-items:start">
+      <div>
+        <div class="mb-6" style="display:grid;gap:1rem;color:var(--slate-600)">
+          <p><i class="fas fa-map-marker-alt text-blue" style="margin-right:.75rem;width:1rem"></i>101 Marina Drive, Suite 500</p>
+          <p><i class="fas fa-phone text-blue" style="margin-right:.75rem;width:1rem"></i>+1 (800) SEA-FLEET</p>
+          <p><i class="fas fa-envelope text-blue" style="margin-right:.75rem;width:1rem"></i>bookings@marinafleet.com</p>
+        </div>
+        <div class="card card-pad card-border">
+          <div class="flex between center-y mb-4"><h3 class="bold">Booking desk hours</h3><span class="pill" id="open-pill">…</span></div>
+          <ul class="hours" id="hours"></ul>
+        </div>
+        <iframe class="map" title="Marina location map" loading="lazy" src="https://maps.google.com/maps?q=marina&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+      </div>
+      <div class="card card-pad card-border" style="padding:2rem">
+        <h2 class="serif bold mb-4" style="font-size:1.6rem">Send us a message</h2>
+        <form id="contact-form" novalidate>
+          <div class="field"><label for="c-name">Full Name</label><input id="c-name" class="input" type="text" autocomplete="name" required><p class="err" id="c-name-err"></p></div>
+          <div class="field"><label for="c-email">Email</label><input id="c-email" class="input" type="email" autocomplete="email" required><p class="err" id="c-email-err"></p></div>
+          <div class="field"><label for="c-topic">Topic</label><select id="c-topic" class="input"><option>Booking enquiry</option><option>Private event</option><option>Fishing charter</option><option>Other</option></select></div>
+          <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" class="input" rows="5" maxlength="600" required></textarea>
+            <div class="flex between"><p class="err" id="c-msg-err"></p><p class="hint" id="c-count">0 / 600</p></div></div>
+          <button class="btn btn-primary" id="c-btn" type="submit">Send Message</button>
+          <p class="text-sm muted mt-4">We reply within one business day.</p>
+        </form>
+      </div>
+    </div></div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>
